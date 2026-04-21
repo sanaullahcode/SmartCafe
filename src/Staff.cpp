@@ -104,3 +104,5 @@ void Staff::manageMenu(vector<MenuItem>& menu) {
         }
     } while (choice != 4);
 }
+
+// Bonus: Login system with username/password - Sana Ullah
