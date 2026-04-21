@@ -96,3 +96,5 @@ void Order::displayReceipt() const {
     cout << "     Thank you for visiting Smart Cafe!\n";
     cout << "  ====================================\n\n";
 }
+
+// Exception handling verified and tested - Hasna Ishtiaq
