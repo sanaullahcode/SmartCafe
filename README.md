@@ -119,3 +119,8 @@ Prevents crashes, handles errors gracefully, gives user-friendly messages.
 ---
 
 Made with ❤️ for Software Engineering Lab – 5th Semester
+
+## Git Branches
+- `main` — stable production code
+- `feature/menu-management` — Staff, FileHandler, menu data
+- `feature/order-system` — Order, Customer, main program
