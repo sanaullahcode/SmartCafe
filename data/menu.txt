@@ -1,0 +1,12 @@
+Coffee,250,Drinks
+Green Tea,180,Drinks
+Cold Brew,300,Drinks
+Mango Shake,350,Drinks
+Burger,450,Fast Food
+Club Sandwich,380,Fast Food
+French Fries,220,Fast Food
+Chicken Roll,320,Fast Food
+Chocolate Cake,280,Desserts
+Brownie,200,Desserts
+Ice Cream,150,Desserts
+Lassi,220,Drinks
