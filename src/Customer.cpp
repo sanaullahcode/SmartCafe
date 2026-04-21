@@ -32,3 +32,5 @@ void Customer::displayInfo() const {
     cout << "  Student       : " << (isStudent ? "Yes (10% discount eligible)" : "No") << "\n";
     cout << "  Orders Placed : " << orderHistory.size() << "\n";
 }
+
+// Bonus: Student discount (10%) implemented - Shahid Nawaz
